@@ -1,0 +1,19 @@
+# Ignore large or sensitive data
+ctg-public-xml/
+*.csv
+*.zip
+*.xml
+
+raw/
+*.xml
+
+# Ignore Python virtual environment
+venv/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore compiled/intermediate files
+__pycache__/
+*.pyc
